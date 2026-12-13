@@ -19,13 +19,22 @@ Additionally, implement a Top-K customer selection strategy to prioritize custom
 
 ## 3. Dataset
 
-The project uses the IBM Telco Customer Churn dataset.
-
+Dataset: IBM Telco Customer Churn
+Source: Kaggle – Telco Customer Churn
 - Total records: 7,043
-- Original features: 32 input columns and 1 target column
-- Target variable: `Churn Value`
+- Original columns: 33
+- Target variable: Churn Value
+  - 0 – Customer stayed
+  - 1 – Customer churned
 
-The dataset contains customer demographics, subscribed services, contract details, payment information and billing information.
+**How to Get the Dataset**
+
+1. Visit the Kaggle dataset link above.
+2. Download the dataset.
+3. Place the CSV file inside the datasets/ folder.
+4. Refer to datasets/README.md for more information.
+
+The dataset itself is not included in this repository.
 
 ## 4. Technologies Used
 
